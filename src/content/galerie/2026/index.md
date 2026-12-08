@@ -153,4 +153,8 @@ photos:
     alt: KP Pardubice-II. liga družstev 1.Loko Pardubice, 2.Sokol Pardubice
   - src: KP Pardubice-vítězné družstvo Sedláková,Nováková,Plachá.jpg
     alt: KP Pardubice-vítězné družstvo Sedláková, Nováková, Plachá
+  - src: MČR II.Liga E.Plachá v družstvu Sokol Pardubice.jpg
+    alt: MČR II.Liga E.Plachá v družstvu Sokol Pardubice
+  - src: MČR II.Liga M.Matušek v družstvu Loko Pardubice.jpg
+    alt: MČR II.Liga M.Matušek v družstvu Loko Pardubice
 ---
