@@ -163,4 +163,6 @@ photos:
     alt: Vánoční Pce-žákyně VS4B 3. Putíková
   - src: Vánoční Pce-žákyně 2. Svatková, 5. Zvárová.jpg
     alt: Vánoční Pce-žákyně 2. Svatková, 5. Zvárová
+  - src: Vánoční Pce-ml.žákyně 1. Zlatohlávková.jpg
+    alt: Vánoční Pce-ml.žákyně 1. Zlatohlávková
 ---
