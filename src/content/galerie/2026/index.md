@@ -159,4 +159,8 @@ photos:
     alt: MČR II.Liga M.Matušek v družstvu Loko Pardubice
   - src: Vánoční Pce-VS5B 1. E.Plachá, 2. Matušek.jpg
     alt: Vánoční Pce-VS5B 1. E. Plachá, 2. Matušek
+  - src: Vánoční Pce-žákyně VS4B 3. Putíková.jpg
+    alt: Vánoční Pce-žákyně VS4B 3. Putíková
+  - src: Vánoční Pce-žákyně 2. Svatková, 5. Zvárová.jpg
+    alt: Vánoční Pce-žákyně 2. Svatková, 5. Zvárová
 ---
