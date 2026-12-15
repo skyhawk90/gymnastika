@@ -157,4 +157,6 @@ photos:
     alt: MČR II.Liga E.Plachá v družstvu Sokol Pardubice
   - src: MČR II.Liga M.Matušek v družstvu Loko Pardubice.jpg
     alt: MČR II.Liga M.Matušek v družstvu Loko Pardubice
+  - src: Vánoční Pce-VS5B 1. E.Plachá, 2. Matušek.jpg
+    alt: Vánoční Pce-VS5B 1. E. Plachá, 2. Matušek
 ---
