@@ -4,8 +4,8 @@ date: 2026-12-12
 place: ''
 medals: ''
 summary:            V krásně opravené tělocvičně T.J. Sokol Pardubice již tradičně pořádali 12.12.2026 vánoční závod pro všechny kategorie sportovních gymnastek, sjelo se kolem 90 dětí. Z našeho oddílu T.J. Sokol Chrudim mělo závodit 12 gymnastek, ale díky nemocem jelo nakonec deset.
-cover: ''
-coverAlt: ''
+cover: Vánoční závod Pardubice-závodnice TJ Sokol Chrudim.jpg
+coverAlt: Vánoční závod Pardubice-závodnice TJ Sokol Chrudim
 draft: false
 ---
 
