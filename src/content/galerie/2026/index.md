@@ -169,4 +169,6 @@ photos:
     alt: Vánoční Pce-ml.žákyně 1. Zlatohlávková
   - src: Vánoční Pce-nejmladší žákyně 2.Medunová,3.Nováková.jpg
     alt: Vánoční Pce-nejmladší žákyně 2.Medunová,3.Nováková
+  - src: Vánoční Pce-1.m. A.Sedláková.jpg
+    alt: Vánoční Pce-1.m. A.Sedláková
 ---
